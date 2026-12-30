@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Press Brake Force Calculator privacy policy</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Shown inside the app, and also works as a web page of its own. The address can end in #en or #lt, and in -light or -dark, such as #lt-dark. -->
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#17191c;--soft:#5b5f65;--link:#1f4fe0}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#17181a;--ink:#f0f0ed;--soft:#a9adb2;--link:#86a8ff}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#17181a;--ink:#f0f0ed;--soft:#a9adb2;--link:#86a8ff}
+body{margin:0 auto;max-width:680px;padding:20px;background:var(--bg);color:var(--ink);font:16px/1.55 Roboto,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-wrap:break-word}
+h1{font-size:26px;line-height:1.2;margin:12px 0 4px}h2{font-size:18px;margin:22px 0 4px}p{margin:0 0 10px}
+a{color:var(--link)}.soft{color:var(--soft)}nav a{display:inline-block;padding:10px 14px 10px 0}
+[hidden]{display:none}
+</style></head><body>
+<nav><a href="#en">English</a><a href="#lt">Lietuviškai</a></nav>
+
+<section id="p-en" lang="en">
+<h1>Privacy policy</h1>
+<p class="soft">Press Brake Force Calculator app for Android, developed by DatumForge Lab. In effect from 30 December 2026.</p>
+<p><strong>Press Brake Force Calculator does not collect, send or share any personal data.</strong> It works without an internet connection and does not ask for permission to use one. It has no accounts, advertising or usage tracking.</p>
+<h2>What is stored on your device</h2>
+<p>The app saves what you enter: the current bend, your machines, punches, dies, materials and settings. This stays in the app’s own storage on your device. The developer cannot see it.</p>
+<h2>Android backup</h2>
+<p>If backup is turned on in your device’s settings, Android may include the app’s data in the backup of your Google account. Google handles that backup under its own privacy policy, and you can turn it off in the device’s settings.</p>
+<h2>Files you save</h2>
+<p>Backup files and PDF reports are created only when you ask for them, and go where you choose. If you save to a cloud service, send a file or use a printer, that service’s own terms apply. The app opens only the files you pick.</p>
+<h2>Deleting your data</h2>
+<p>Use “Clear all data” in the app’s Settings, clear the app’s storage in Android’s settings, or uninstall the app. Files you saved elsewhere stay until you delete them.</p>
+<h2>Children</h2>
+<p>The app is a tool for metalworking and is not aimed at children. It collects no data from anyone, of any age.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version and its date will be shown here.</p>
+<h2>Contact</h2>
+<p>Questions about privacy: <a href="mailto:datumforgelab@gmail.com">datumforgelab@gmail.com</a></p>
+</section>
+
+<section id="p-lt" lang="lt">
+<h1>Privatumo politika</h1>
+<p class="soft">„Press Brake Force Calculator“ programėlė, skirta „Android“. Kūrėjas – „DatumForge Lab“. Galioja nuo 2026 m. gruodžio 30 d.</p>
+<p><strong>„Press Brake Force Calculator“ nerenka, nesiunčia ir niekam neperduoda jokių asmens duomenų.</strong> Programėlė veikia be interneto ir neprašo leidimo juo naudotis. Joje nėra paskyrų, reklamų ar naudojimo stebėjimo.</p>
+<h2>Kas saugoma jūsų įrenginyje</h2>
+<p>Programėlė išsaugo tai, ką įvedate: dabartinį lenkimą, presus, puansonus, matricas, medžiagas ir nustatymus. Šie duomenys lieka programėlės saugykloje jūsų įrenginyje. Kūrėjas jų nemato.</p>
+<h2>„Android“ atsarginės kopijos</h2>
+<p>Jei įrenginio nustatymuose įjungtas atsarginis kopijavimas, „Android“ gali įtraukti programėlės duomenis į jūsų „Google“ paskyros atsarginę kopiją. Šią kopiją „Google“ tvarko pagal savo privatumo politiką, o kopijavimą galite išjungti įrenginio nustatymuose.</p>
+<h2>Jūsų išsaugomi failai</h2>
+<p>Atsarginių kopijų failai ir PDF ataskaitos sukuriami tik jums paprašius ir įrašomi ten, kur pasirenkate. Jei failą išsaugote debesijos paslaugoje, jį kam nors siunčiate ar spausdinate, galioja tos paslaugos sąlygos. Programėlė atidaro tik jūsų pasirinktus failus.</p>
+<h2>Duomenų ištrynimas</h2>
+<p>Programėlės nustatymuose paspauskite „Ištrinti visus duomenis“, išvalykite programėlės saugyklą „Android“ nustatymuose arba pašalinkite programėlę. Kitur išsaugoti failai lieka, kol juos ištrinsite.</p>
+<h2>Vaikai</h2>
+<p>Programėlė yra metalo apdirbimo įrankis ir nėra skirta vaikams. Ji nerenka jokio amžiaus žmonių duomenų.</p>
+<h2>Pakeitimai</h2>
+<p>Jei ši politika pasikeis, čia bus paskelbta nauja jos versija ir data.</p>
+<h2>Kontaktai</h2>
+<p>Klausimai dėl privatumo: <a href="mailto:datumforgelab@gmail.com">datumforgelab@gmail.com</a></p>
+</section>
+
+<script>
+{
+  const show = () => {
+    const [lang, theme] = location.hash.slice(1).split('-'), root = document.documentElement;
+    const lt = lang === 'lt';
+    document.getElementById('p-en').hidden = lt; document.getElementById('p-lt').hidden = !lt;
+    root.lang = lt ? 'lt' : 'en'; document.title = lt ? 'Press Brake Force Calculator privatumo politika' : 'Press Brake Force Calculator privacy policy';
+    if (theme) root.dataset.theme = theme;
+    scrollTo(0, 0);
+  };
+  addEventListener('hashchange', show); show();
+}
+</script>
+</body></html>
